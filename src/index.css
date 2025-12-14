@@ -1,0 +1,101 @@
+body {
+  background-color: #000000;
+  display: flex;
+  justify-content: center;  
+  align-items: center;   
+}
+
+.parentCard {
+  height: auto;
+  width: 400px;
+  border-radius: 12px;
+   background-size: cover;
+  background-position: center;
+  background-image: url('https://images.unsplash.com/photo-1522836924445-4478bdeb860c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDh8fG5vdGVwYWR8ZW58MHx8MHx8fDA%3D');
+  padding: 12px;
+}
+
+.childCard {
+  height: 200px;
+  width: 200px;
+  background-color: #fff;
+  border-radius: 12px;
+  transform: rotate(3deg);
+  margin-left: 12%;
+}
+
+.childCard01{
+  height: 200px;
+  width: 200px;
+  background-color: #fff;
+  border-radius: 12px;
+  margin-left: 44%;
+  transform: rotate(-13deg);
+  margin-top: 8%;
+}
+.childCard02{
+  height: 200px;
+  width: 200px;
+  background-color: #fff;
+  border-radius: 12px;
+  transform: rotate(3deg);
+  margin-left:8%;
+  margin-top:10%;
+}
+.childCard03{
+  height: 200px;
+  width: 200px;
+  background-color: #fff;
+  border-radius: 12px;
+  margin-left: 44%;
+  transform: rotate(-13deg);
+  margin-top: 8%;
+}
+
+.tilt-right,
+.tilt-left {
+  height: 150px;
+  width: 150px;
+  color: #000;
+  padding: 5px 5px;
+  margin-left: 10%;
+  border-radius: 17px;
+}
+
+.tilt-right h1,
+.tilt-left h1 {
+  margin: 8px 0;      
+  font-size: 25px;
+}
+
+.tilt-right p,
+.tilt-left p {
+  margin: 8px 0;      
+  font-size: 14px;
+}
+
+/* Serial number color removed, will be dynamic */
+.sn {
+  font-size: 24px;
+}
+
+/* Pin colors can remain as they are */
+.pin, .pin01, .pin02, .pin03 {
+  margin-left: 40%;
+}
+
+.pin {
+  color: tomato;
+}
+
+.pin01 {
+  color: rgb(100, 162, 182);
+}
+
+.pin02 {
+  color: rgb(160, 68, 194);
+}
+
+.pin03 {
+  color: tomato;
+}
